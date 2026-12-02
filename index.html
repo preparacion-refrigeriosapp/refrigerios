@@ -130,8 +130,6 @@ footer{color:var(--muted);font-size:13px;text-align:center;display:grid;gap:4px}
 </div>
 <div class="wrap">
 
-  <div class="today" id="today"></div>
-
   <section class="card c1" aria-labelledby="h1s">
     <div class="step"><b>1</b><h2 id="h1s">Base láctea</h2></div>
     <div class="opts" id="bases"></div>
@@ -399,7 +397,7 @@ $("copy").onclick=async()=>{
   try{await navigator.clipboard.writeText(state.copyText);$("ok").textContent="Copiado. Pegalo en WhatsApp para el encargado del depósito.";}
   catch(e){$("ok").textContent="No se pudo copiar desde aquí.";}
 };
-renderToday(); render();
+render();
 if("serviceWorker" in navigator && location.protocol==="https:"){navigator.serviceWorker.register("sw.js").catch(()=>{});}
 </script>
 </body>
